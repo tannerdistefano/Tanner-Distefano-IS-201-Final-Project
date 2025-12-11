@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tanner Distefano - Resume</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #b3d9ff; /* baby blue */
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        /* Flex layout for left/right columns */
+        .main-content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .left-column {
+            flex: 1 1 55%;
+            min-width: 300px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .right-column {
+            flex: 1 1 40%;
+            min-width: 250px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .section {
+            background-color: #ffffff; /* white background for readability */
+            color: #000000; /* black text */
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+            border-bottom: 2px solid #b3d9ff;
+            padding-bottom: 5px;
+        }
+
+        h2 {
+            font-size: 24px;
+            margin-bottom: 15px;
+            border-bottom: 1px solid #b3d9ff;
+            padding-bottom: 3px;
+        }
+
+        p, li {
+            line-height: 1.6;
+            margin: 5px 0;
+        }
+
+        ul {
+            list-style-type: disc;
+            margin-left: 20px;
+        }
+
+        .job-title {
+            font-weight: bold;
+        }
+
+        .dates {
+            font-style: italic;
+            font-size: 0.9em;
+            margin-bottom: 8px;
+        }
+
+        .skill-list, .recognition-list, .hobby-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill-list div, .recognition-list div, .hobby-list div {
+            border: 1px solid #b3d9ff;
+            padding: 8px 12px;
+            border-radius: 8px;
+            background-color: #e6f2ff; /* subtle lighter blue for items */
+        }
+
+        .contact-info p {
+            margin: 3px 0;
+        }
+
+        a {
+            color: #000000;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* Responsive for smaller screens */
+        @media (max-width: 900px) {
+            .main-content {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="main-content">
+            <!-- Left column -->
+            <div class="left-column">
+                <div class="section contact-info">
+                    <h1>Tanner Distefano</h1>
+                    <p>1683 N Aspen Circle</p>
+                    <p>Saratoga Springs, UT 84045</p>
+                    <p>(801) 500-9067</p>
+                    <p>tannerld3672@gmail.com</p>
+                </div>
+
+                <div class="section education">
+                    <h2>Education</h2>
+                    <p class="job-title">Westlake High School — Graduate - Class of 2022</p>
+                    <ul>
+                        <li>Hugh O’Brien Youth Leadership (HOBY) recognition</li>
+                        <li>National Honor Society - 4 year member</li>
+                        <li>Member Westlake Varsity Golf Team all four years</li>
+                    </ul>
+
+                    <p class="job-title">Brigham Young University — Business Student</p>
+                    <p class="dates">January 2025 - Current</p>
+                    <ul>
+                        <li>Proficiency in Information Systems, Accounting, and Marketing</li>
+                    </ul>
+                </div>
+
+                <div class="section skills">
+                    <h2>Skills</h2>
+                    <div class="skill-list">
+                        <div>Customer service & operations</div>
+                        <div>Small Business Operations</div>
+                        <div>Inventory Management</div>
+                        <div>Financial Education and Investment</div>
+                    </div>
+                </div>
+
+                <div class="section recognition">
+                    <h2>Recognition</h2>
+                    <div class="recognition-list">
+                        <div>Eagle Scout (2019)</div>
+                        <div>VARSITY: Lettered in Golf all four years of High School</div>
+                        <div>Academic All-State: Recipient all four years</div>
+                        <div>National Honor Society: Recognition and Membership all four years</div>
+                        <div>Guinness World Record: Make a wish for largest blanket fort</div>
+                        <div>2022-2024 LDS Missionary Service: Proficiency in American Sign Language</div>
+                        <div>Masonic Foundation of Utah: Recurring scholarship recipient</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right column -->
+            <div class="right-column">
+                <div class="section experience">
+                    <h2>Experience</h2>
+                    <p class="job-title">Thanksgiving Point / Travis Matthews — Pro Shop, Events, and Sales Operator</p>
+                    <p class="dates">Nov 2021 - Oct 2022</p>
+                    <ul>
+                        <li>Scheduling and event planning</li>
+                        <li>Outbound Sales Experience at events</li>
+                        <li>Efficiency in corporate planning and sales valuation</li>
+                    </ul>
+
+                    <p class="job-title">America First Credit Union — Teller and Loan Officer</p>
+                    <p class="dates">October 2024 - Current</p>
+                    <ul>
+                        <li>Experience in lending and investments</li>
+                        <li>Financial management and teaching</li>
+                    </ul>
+
+                    <p class="job-title">Tote-a-Fort — Sales Analysis, Marketing, and Events Planning</p>
+                    <p class="dates">2018 - Dec 2025</p>
+                    <ul>
+                        <li>Responsible for inventory management</li>
+                        <li>Sales and data science</li>
+                        <li>Assist in sales activities including delivery, packaging, and fulfillment</li>
+                    </ul>
+                </div>
+
+               <div class="section hobbies">
+    <h2>Hobbies / Links</h2>
+    <div class="hobby-list">
+        <div>
+            <a href="hobbies.html" target="_blank">View my hobbies</a>
+        </div>
+    </div>
+</div>
+
+<div class="section games">
+    <h2>Games / Links</h2>
+    <div class="game-list">
+        <div>
+            <a href="game.html" target="_blank">View my games</a>
+        </div>
+    </div>
+</div>
+
+
+</body>
+</html>
